@@ -1,6 +1,7 @@
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
+import { ZodError } from "zod";
 
 import recordRoutes from "./routes/record.routes";
 import exerciseRoutes from "./routes/exercise.routes";
@@ -28,6 +29,10 @@ app.use("/api/exercises", exerciseRoutes);
 
 // error handler
 app.use((err: any, req: any, res: any, next: any) => {
+  if (err instanceof ZodError) {
+    res.status(400).json({ message: err.issues[0].message });
+    return;
+  }
   console.error(err);
   res.status(500).json({ message: "Internal Server Error" });
 });

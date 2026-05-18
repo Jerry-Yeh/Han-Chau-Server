@@ -1,4 +1,5 @@
 @baseUrl = http://localhost:3000
+# @baseUrl = https://han-chau-server-production.up.railway.app
 
 ### Health Check
 GET {{baseUrl}}/
@@ -11,3 +12,6 @@ GET {{baseUrl}}/api/exercises?offset=0&limit=5
 
 ### Get exercises - second page
 GET {{baseUrl}}/api/exercises?offset=5&limit=5
+
+### Get exercise
+GET {{baseUrl}}/api/exercises/1
