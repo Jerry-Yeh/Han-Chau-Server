@@ -33,7 +33,7 @@ model Exercise {
 
   muscles         ExerciseMuscle[]
   planExercises   WorkoutPlanTemplateExercise[]
-  recordExercises WorkoutRecordExercise[]
+  recordSets      WorkoutRecordSet[]
 
   @@map("exercise")
 }
@@ -85,36 +85,26 @@ model WorkoutPlanTemplateExercise {
 model WorkoutRecord {
   id           String                  @id @default(uuid())
   userId       String                  @map("user_id")
-  planId       String                  @map("plan_id")
-  note         String
-  time         String
-  exerciseList WorkoutRecordExercise[]
+  templateId   String                  @map("template_id")
+  note         String?
+  time         DateTime
+  sets WorkoutRecordSet[]
 
-  user User                @relation(fields: [userId], references: [id])
-  plan WorkoutPlanTemplate @relation(fields: [planId], references: [id])
+  user User                    @relation(fields: [userId], references: [id])
+  template WorkoutPlanTemplate @relation(fields: [templateId], references: [id])
 
   @@map("workout_record")
 }
 
-model WorkoutRecordExercise {
-  id              String                    @id @default(uuid())
-  exerciseId      Int                       @map("exercise_id")
-  workoutRecordId String                    @map("workout_record_id")
-  sets            WorkoutRecordExerciseSet[]
+model WorkoutRecordSet {
+  id              String @id @default(uuid())
+  exerciseId      Int    @map("exercise_id")
+  workoutRecordId String @map("workout_record_id")
+  reps            Int
+  weight          Float
 
   exercise      Exercise      @relation(fields: [exerciseId], references: [id])
   workoutRecord WorkoutRecord @relation(fields: [workoutRecordId], references: [id])
 
-  @@map("workout_record_exercise")
-}
-
-model WorkoutRecordExerciseSet {
-  id                      String @id @default(uuid())
-  reps                    Int
-  weight                  Float
-  workoutRecordExerciseId String @map("workout_record_exercise_id")
-
-  workoutRecordExercise WorkoutRecordExercise @relation(fields: [workoutRecordExerciseId], references: [id])
-
-  @@map("workout_record_exercise_set")
+  @@map("workout_record_set")
 }
