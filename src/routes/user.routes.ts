@@ -1,13 +1,14 @@
-import { Router, Request, Response, NextFunction } from "express";
+import { Router, Request, Response, NextFunction } from 'express';
 
-import { prisma } from "../lib/prisma";
-import { PostUserParamsSchema } from "../schemas/user.schema";
+import { prisma } from '../lib/prisma';
+import { PostUserParamsSchema } from '../schemas/user.schema';
 
 const router = Router();
 
-router.post("/", async (req: Request, res: Response, next: NextFunction) => {
+router.post('/', async (req: Request, res: Response, next: NextFunction) => {
   try {
-    const { id, name, height, weight, gender, birth, amount, level, targetWeight } = PostUserParamsSchema.parse(req.body);
+    const { id, name, height, weight, gender, birth, amount, level, targetWeight, login } =
+      PostUserParamsSchema.parse(req.body);
 
     const user = await prisma.user.create({
       data: {
@@ -20,6 +21,7 @@ router.post("/", async (req: Request, res: Response, next: NextFunction) => {
         amount,
         level,
         targetWeight,
+        login,
       },
     });
 

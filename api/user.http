@@ -12,5 +12,5 @@ Content-Type: application/json
   "amount": "MODERATE",
   "level": "INTERMEDIATE",
   "targetWeight": 80,
-  "login": "GOOGLE",
+  "login": "GOOGLE"
 }

@@ -1,11 +1,11 @@
-import { Router, Request, Response, NextFunction } from "express";
+import { Router, Request, Response, NextFunction } from 'express';
 
-import { prisma } from "../lib/prisma";
-import { GetExercisesQuerySchema, GetExerciseParamsSchema } from "../schemas/exercise.schema";
+import { prisma } from '../lib/prisma';
+import { GetExercisesQuerySchema, GetExerciseParamsSchema } from '../schemas/exercise.schema';
 
 const router = Router();
 
-router.get("/", async (req: Request, res: Response, next: NextFunction) => {
+router.get('/', async (req: Request, res: Response, next: NextFunction) => {
   try {
     const { offset, limit } = GetExercisesQuerySchema.parse(req.query);
 
@@ -34,7 +34,7 @@ router.get("/", async (req: Request, res: Response, next: NextFunction) => {
   }
 });
 
-router.get("/:id", async (req: Request, res: Response, next: NextFunction) => {
+router.get('/:id', async (req: Request, res: Response, next: NextFunction) => {
   try {
     const { id } = GetExerciseParamsSchema.parse(req.params);
     const exercise = await prisma.exercise.findUnique({
@@ -45,7 +45,7 @@ router.get("/:id", async (req: Request, res: Response, next: NextFunction) => {
     });
 
     if (!exercise) {
-      res.status(404).json({ message: "Exercise not found" });
+      res.status(404).json({ message: 'Exercise not found' });
       return;
     }
 

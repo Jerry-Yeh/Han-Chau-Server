@@ -1,8 +1,8 @@
-import "dotenv/config";
-import { PrismaPg } from "@prisma/adapter-pg";
+import 'dotenv/config';
+import { PrismaPg } from '@prisma/adapter-pg';
 
-import { PrismaClient, Prisma } from "@prisma/client"
-import exercises from "./data/exercises.json";
+import { PrismaClient, Prisma } from '@prisma/client';
+import exercises from './data/exercises.json';
 
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
 const prisma = new PrismaClient({ adapter });
