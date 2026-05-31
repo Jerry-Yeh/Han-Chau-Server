@@ -11,8 +11,43 @@ datasource db {
   provider = "postgresql"
 }
 
+enum Gender {
+  MALE
+  FEMALE
+}
+
+enum Amount {
+  BEDRIDDEN
+  SEDENTARY
+  LIGHT
+  MODERATE
+  HEAVY
+  ATHLETE
+}
+
+enum Level {
+  BEGINNER
+  INTERMEDIATE
+  ADVANCED
+}
+
+enum Login {
+  GOOGLE
+  FACEBOOK
+  LINE
+}
+
 model User {
-  id      String                @id @default(uuid())
+  id           String  @id // Firebase UID
+  name         String
+  height       Float?
+  weight       Float?
+  gender       Gender?
+  birth        DateTime? @db.Date
+  amount       Amount?
+  level        Level?
+  targetWeight Float?  @map("target_weight")
+  login        Login?
 
   records WorkoutRecord[]
   plans   WorkoutPlanTemplate[]
@@ -71,9 +106,9 @@ model WorkoutPlanTemplate {
 
 model WorkoutPlanTemplateExercise {
   id                    String @id @default(uuid())
-  exerciseId            Int    @map("exercise_id")
   sets                  Int
   reps                  Int
+  exerciseId            Int    @map("exercise_id")
   workoutPlanTemplateId String @map("workout_plan_template_id")
 
   exercise            Exercise            @relation(fields: [exerciseId], references: [id])

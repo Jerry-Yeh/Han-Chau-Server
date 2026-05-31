@@ -3,8 +3,9 @@ import cors from "cors";
 import dotenv from "dotenv";
 import { ZodError } from "zod";
 
-import workoutRecordRoutes from "./routes/workoutRecord.routes";
+import userRoutes from "./routes/user.routes";
 import exerciseRoutes from "./routes/exercise.routes";
+import workoutRecordRoutes from "./routes/workoutRecord.routes";
 
 dotenv.config();
 
@@ -24,8 +25,9 @@ app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);
 });
 
-app.use("/api/workout-records", workoutRecordRoutes);
+app.use("/api/users", userRoutes);
 app.use("/api/exercises", exerciseRoutes);
+app.use("/api/workout-records", workoutRecordRoutes);
 
 // error handler
 app.use((err: any, req: any, res: any, next: any) => {
