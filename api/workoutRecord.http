@@ -1,0 +1,5 @@
+@baseUrl = http://localhost:3000
+# @baseUrl = https://han-chau-server-production.up.railway.app
+
+### Get workout records
+GET {{baseUrl}}/api/workout-records

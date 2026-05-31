@@ -1,0 +1,11 @@
+@baseUrl = http://localhost:3000
+# @baseUrl = https://han-chau-server-production.up.railway.app
+
+### Post user
+POST {{baseUrl}}/api/users
+Content-Type: application/json
+
+{
+  "id": "Ahs3fwmvJEU3F7uqMBL728lvvoJ3",
+  "name": "Jerry"
+}

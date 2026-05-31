@@ -1,0 +1,17 @@
+@baseUrl = http://localhost:3000
+# @baseUrl = https://han-chau-server-production.up.railway.app
+
+### Get workout plans
+GET {{baseUrl}}/api/workout-plan
+
+### Post workout plan
+POST {{baseUrl}}/api/workout-plan
+Content-Type: application/json
+
+{
+  "userId": "Ahs3fwmvJEU3F7uqMBL728lvvoJ3",
+  "name": "國際練胸日",
+  "exerciseList": [
+    { "id": 77, "sets": 3, "reps": 10 }
+  ]
+}
