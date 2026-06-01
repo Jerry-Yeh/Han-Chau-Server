@@ -50,7 +50,7 @@ model User {
   login        Login?
 
   records WorkoutRecord[]
-  plans   WorkoutPlanTemplate[]
+  plans   WorkoutPlan[]
 
   @@map("user")
 }
@@ -67,7 +67,7 @@ model Exercise {
   video          Json?
 
   muscles         ExerciseMuscle[]
-  planExercises   WorkoutPlanTemplateExercise[]
+  planExercises   WorkoutPlanExercise[]
   recordSets      WorkoutRecordSet[]
 
   @@map("exercise")
@@ -92,29 +92,29 @@ model ExerciseMuscle {
   @@map("exercise_muscle")
 }
 
-model WorkoutPlanTemplate {
-  id           String                        @id @default(uuid())
-  userId       String                        @map("user_id")
+model WorkoutPlan {
+  id           String               @id @default(uuid())
+  userId       String               @map("user_id")
   name         String
-  exerciseList WorkoutPlanTemplateExercise[]
+  exerciseList WorkoutPlanExercise[]
   records      WorkoutRecord[]
 
   user User @relation(fields: [userId], references: [id])
 
-  @@map("workout_plan_template")
+  @@map("workout_plan")
 }
 
-model WorkoutPlanTemplateExercise {
-  id                    String @id @default(uuid())
-  sets                  Int
-  reps                  Int
-  exerciseId            Int    @map("exercise_id")
-  workoutPlanTemplateId String @map("workout_plan_template_id")
+model WorkoutPlanExercise {
+  id            String @id @default(uuid())
+  sets          Int
+  reps          Int
+  exerciseId    Int    @map("exercise_id")
+  workoutPlanId String @map("workout_plan_id")
 
-  exercise            Exercise            @relation(fields: [exerciseId], references: [id])
-  workoutPlanTemplate WorkoutPlanTemplate @relation(fields: [workoutPlanTemplateId], references: [id])
+  exercise    Exercise    @relation(fields: [exerciseId], references: [id])
+  workoutPlan WorkoutPlan @relation(fields: [workoutPlanId], references: [id])
 
-  @@map("workout_plan_template_exercise")
+  @@map("workout_plan_exercise")
 }
 
 model WorkoutRecord {
@@ -126,7 +126,7 @@ model WorkoutRecord {
   sets WorkoutRecordSet[]
 
   user User                    @relation(fields: [userId], references: [id])
-  template WorkoutPlanTemplate @relation(fields: [templateId], references: [id])
+  template WorkoutPlan @relation(fields: [templateId], references: [id])
 
   @@map("workout_record")
 }

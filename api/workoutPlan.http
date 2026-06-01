@@ -1,8 +1,8 @@
 ### Get workout plans
-GET {{baseUrl}}/api/workout-plan
+GET {{baseUrl}}/api/workout-plans
 
 ### Post workout plan
-POST {{baseUrl}}/api/workout-plan
+POST {{baseUrl}}/api/workout-plans
 Content-Type: application/json
 
 {
