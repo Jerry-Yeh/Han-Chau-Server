@@ -1,2 +1,32 @@
 ### Get workout records
 GET {{baseUrl}}/api/workout-records
+
+### Post workout record
+POST {{baseUrl}}/api/workout-records
+Content-Type: application/json
+
+{
+  "userId": "Ahs3fwmvJEU3F7uqMBL728lvvoJ3",
+  "planId": "150c0b1d-1580-4126-8442-1fc5608d3602",
+  "note": "今天夾胸夾得很爽，爽到最後一下不小心放出屁來，還好沒有人發現，因為我也不小心炸出一點便便，下次記得不要再用那台，改用後面那台",
+  "date": "2026-06-01",
+  "exerciseList": [
+    {
+      "exerciseId": 77,
+      "sets": [
+        {
+          "reps": 10,
+          "weight": 50
+        },
+        {
+          "reps": 10,
+          "weight": 50
+        },
+        {
+          "reps": 10,
+          "weight": 50
+        }
+      ]
+    }
+  ]
+}
