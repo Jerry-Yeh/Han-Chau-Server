@@ -8,15 +8,13 @@ export const GetWorkoutPlansQuerySchema = z.object({
 export const PostWorkoutPlanParamsSchema = z.object({
   userId: z.string(),
   name: z.string().min(1).max(255),
-  exerciseList: z
-    .array(
-      z.object({
-        id: z.number().int().positive(),
-        sets: z.number().int().positive(),
-        reps: z.number().int().positive(),
-      }),
-    )
-    .min(1),
+  exerciseList: z.array(
+    z.object({
+      id: z.number().int().positive(),
+      sets: z.number().int().positive(),
+      reps: z.number().int().positive(),
+    }),
+  ),
 });
 
 export type PostWorkoutPlanParams = z.infer<typeof PostWorkoutPlanParamsSchema>;
