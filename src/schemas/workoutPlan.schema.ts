@@ -6,7 +6,6 @@ export const GetWorkoutPlansQuerySchema = z.object({
 });
 
 export const PostWorkoutPlanParamsSchema = z.object({
-  userId: z.string(),
   name: z.string().min(1).max(255),
   exerciseList: z.array(
     z.object({

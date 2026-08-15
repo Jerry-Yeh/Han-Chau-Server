@@ -7,6 +7,7 @@ import userRoutes from './routes/user.routes';
 import exerciseRoutes from './routes/exercise.routes';
 import workoutPlanRoutes from './routes/workoutPlan.routes';
 import workoutRecordRoutes from './routes/workoutRecord.routes';
+import { verifyToken } from './middlewares/auth';
 
 dotenv.config();
 
@@ -18,7 +19,7 @@ app.use(cors());
 app.use(express.json());
 
 // health check
-app.get('/', (req, res) => {
+app.get('/', (_req, res) => {
   res.send('Han-Chau-Server is running 🚀');
 });
 
@@ -28,11 +29,11 @@ app.listen(PORT, () => {
 
 app.use('/api/users', userRoutes);
 app.use('/api/exercises', exerciseRoutes);
-app.use('/api/workout-plans', workoutPlanRoutes);
-app.use('/api/workout-records', workoutRecordRoutes);
+app.use('/api/workout-plans', verifyToken, workoutPlanRoutes);
+app.use('/api/workout-records', verifyToken, workoutRecordRoutes);
 
 // error handler
-app.use((err: any, req: any, res: any, next: any) => {
+app.use((err: any, _req: any, res: any, _next: any) => {
   if (err instanceof ZodError) {
     res.status(400).json({ message: err.issues[0].message });
     return;

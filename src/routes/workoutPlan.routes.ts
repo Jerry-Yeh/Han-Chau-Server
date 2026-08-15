@@ -11,16 +11,18 @@ const router = Router();
 router.get('/', async (req: Request, res: Response, next: NextFunction) => {
   try {
     const { offset, limit } = GetWorkoutPlansQuerySchema.parse(req.query);
+    const userId = req.user!.id;
 
     const [data, total] = await Promise.all([
       prisma.workoutPlan.findMany({
+        where: { userId },
         skip: offset,
         take: limit,
         include: {
           exerciseList: { select: { exerciseId: true, sets: true, reps: true } },
         },
       }),
-      prisma.workoutPlan.count(),
+      prisma.workoutPlan.count({ where: { userId } }),
     ]);
 
     res.json({
@@ -36,7 +38,8 @@ router.get('/', async (req: Request, res: Response, next: NextFunction) => {
 
 router.post('/', async (req: Request, res: Response, next: NextFunction) => {
   try {
-    const { userId, name, exerciseList } = PostWorkoutPlanParamsSchema.parse(req.body);
+    const { name, exerciseList } = PostWorkoutPlanParamsSchema.parse(req.body);
+    const userId = req.user!.id;
 
     const workoutPlan = await prisma.workoutPlan.create({
       data: {
