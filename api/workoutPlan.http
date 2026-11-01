@@ -1,8 +1,10 @@
 ### Get workout plans
 GET {{baseUrl}}/api/workout-plans
+Authorization: Bearer {{token}}
 
 ### Post workout plan
 POST {{baseUrl}}/api/workout-plans
+Authorization: Bearer {{token}}
 Content-Type: application/json
 
 {

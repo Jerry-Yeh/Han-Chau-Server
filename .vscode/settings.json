@@ -1,7 +1,8 @@
 {
   "rest-client.environmentVariables": {
     "$shared": {
-      "baseUrl": "http://localhost:3000"
+      "baseUrl": "http://localhost:3000",
+      "token": ""
     },
     "production": {
       "baseUrl": "https://han-chau-server-production.up.railway.app"

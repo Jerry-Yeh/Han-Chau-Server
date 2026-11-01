@@ -1,8 +1,10 @@
 ### Get workout records
 GET {{baseUrl}}/api/workout-records
+Authorization: Bearer {{token}}
 
 ### Post workout record
 POST {{baseUrl}}/api/workout-records
+Authorization: Bearer {{token}}
 Content-Type: application/json
 
 {
