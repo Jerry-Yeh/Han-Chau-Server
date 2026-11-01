@@ -5,6 +5,10 @@ export const GetWorkoutPlansQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(100).default(20),
 });
 
+export const WorkoutPlanIdParamsSchema = z.object({
+  id: z.uuid(),
+});
+
 export const PostWorkoutPlanParamsSchema = z.object({
   name: z.string().min(1).max(255),
   exerciseList: z.array(
@@ -16,4 +20,5 @@ export const PostWorkoutPlanParamsSchema = z.object({
   ),
 });
 
+export type WorkoutPlanIdParams = z.infer<typeof WorkoutPlanIdParamsSchema>;
 export type PostWorkoutPlanParams = z.infer<typeof PostWorkoutPlanParamsSchema>;
