@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import { PrismaPg } from '@prisma/adapter-pg';
 
-import { PrismaClient, Prisma } from '@prisma/client';
+import { PrismaClient, Prisma, ExerciseLevel } from '@prisma/client';
 import exercises from './data/exercises.json';
 
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
@@ -24,7 +24,7 @@ async function main() {
       update: {
         nameEn: exercise.nameEn,
         nameZh: exercise.nameZh,
-        level: exercise.level,
+        level: exercise.level as ExerciseLevel,
         modality: exercise.modality,
         upperLowerCore: exercise.upperLowerCore,
         pushPull: exercise.pushPull,
@@ -35,7 +35,7 @@ async function main() {
         id: exercise.id,
         nameEn: exercise.nameEn,
         nameZh: exercise.nameZh,
-        level: exercise.level,
+        level: exercise.level as ExerciseLevel,
         modality: exercise.modality,
         upperLowerCore: exercise.upperLowerCore,
         pushPull: exercise.pushPull,

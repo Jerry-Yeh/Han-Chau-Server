@@ -31,6 +31,12 @@ enum Level {
   ADVANCED
 }
 
+enum ExerciseLevel {
+  BEGINNER
+  INTERMEDIATE
+  ADVANCED
+}
+
 enum Login {
   GOOGLE
   FACEBOOK
@@ -59,7 +65,7 @@ model Exercise {
   id             Int     @id
   nameEn         String  @map("name_en")
   nameZh         String  @map("name_zh")
-  level          Int
+  level          ExerciseLevel
   modality       Int
   upperLowerCore Int     @map("upper_lower_core")
   pushPull       Int     @map("push_pull")

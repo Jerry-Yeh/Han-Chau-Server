@@ -6,7 +6,7 @@
       "end": 95
     },
     "id": 77,
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 1,
     "muscles": [30, 3],
     "pushPull": 2,
@@ -17,7 +17,7 @@
   },
   {
     "nameZh": "上斜啞鈴反向後三角平舉",
-    "level": 3,
+    "level": "ADVANCED",
     "pushPull": 1,
     "upperLowerCore": 1,
     "modality": 1,
@@ -35,7 +35,7 @@
     "nameEn": "Lying EZ-Bar Triceps Extension",
     "upperLowerCore": 1,
     "pushPull": 1,
-    "level": 2
+    "level": "INTERMEDIATE"
   },
   {
     "video": {
@@ -46,7 +46,7 @@
     "muscles": [5, 20],
     "upperLowerCore": 1,
     "nameEn": "Incline Dumbbell Bench Press",
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 1,
     "nameZh": "上斜啞鈴仰臥推舉",
     "id": 124,
@@ -56,7 +56,7 @@
   {
     "pushPull": 2,
     "muscles": [30, 3],
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 2,
     "nameEn": "Kneeling Cable Curl",
     "modality": 2,
@@ -71,7 +71,7 @@
     "nameEn": "Seated Single-Leg Calf Raise",
     "modality": 3,
     "muscles": [4, 19],
-    "level": 2,
+    "level": "INTERMEDIATE",
     "upperLowerCore": 2,
     "nameZh": "坐姿單腳小腿上提"
   },
@@ -89,7 +89,7 @@
     "modality": 3,
     "joint": 2,
     "id": 228,
-    "level": 2
+    "level": "INTERMEDIATE"
   },
   {
     "muscles": [5, 20],
@@ -97,7 +97,7 @@
     "joint": 2,
     "pushPull": 1,
     "nameZh": "上斜啞鈴飛鳥",
-    "level": 3,
+    "level": "ADVANCED",
     "id": 144,
     "modality": 1,
     "nameEn": "Incline Dumbbell Fly"
@@ -105,7 +105,7 @@
   {
     "pushPull": 2,
     "nameZh": "仰臥上下式滑輪繩索彎舉",
-    "level": 3,
+    "level": "ADVANCED",
     "nameEn": "Lying High Cable Curl",
     "joint": 2,
     "upperLowerCore": 1,
@@ -127,7 +127,7 @@
     "id": 26,
     "muscles": [1, 14],
     "nameEn": "V-Up",
-    "level": 1
+    "level": "BEGINNER"
   },
   {
     "video": {
@@ -142,7 +142,7 @@
     "muscles": [6, 22],
     "upperLowerCore": 2,
     "nameZh": "啞鈴反向弓箭步",
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameEn": "Dumbbell Reverse Lunge"
   },
   {
@@ -152,7 +152,7 @@
     "id": 14,
     "pushPull": 1,
     "nameEn": "Reverse Cable Chop",
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "反向滑輪繩索伐木",
     "modality": 2
   },
@@ -169,12 +169,12 @@
     "upperLowerCore": 1,
     "nameZh": "交替啞鈴槌式彎舉",
     "joint": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 2
   },
   {
     "pushPull": 2,
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 1,
     "upperLowerCore": 2,
     "id": 154,
@@ -189,7 +189,7 @@
       "start": 80,
       "end": 122
     },
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 2,
     "upperLowerCore": 1,
     "joint": 1,
@@ -206,7 +206,7 @@
     "nameZh": "滑輪繩索側平舉",
     "id": 221,
     "upperLowerCore": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "joint": 2,
     "pushPull": 1
   },
@@ -216,7 +216,7 @@
       "start": 130,
       "end": 190
     },
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameZh": "單手滑輪繩索側平舉",
     "upperLowerCore": 1,
     "nameEn": "Single-Arm Cable Lateral Raise",
@@ -240,7 +240,7 @@
     "id": 23,
     "muscles": [1, 14],
     "nameZh": "單車式捲腹",
-    "level": 3
+    "level": "ADVANCED"
   },
   {
     "video": {
@@ -256,7 +256,7 @@
     "nameZh": "寬握滑輪下拉",
     "id": 45,
     "pushPull": 2,
-    "level": 1
+    "level": "BEGINNER"
   },
   {
     "id": 75,
@@ -264,7 +264,7 @@
     "modality": 1,
     "pushPull": 2,
     "nameZh": "上斜交替啞鈴彎舉",
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [30, 3],
     "joint": 2,
     "upperLowerCore": 1
@@ -278,7 +278,7 @@
     "muscles": [5, 20],
     "nameEn": "Push-Up",
     "nameZh": "伏地挺身",
-    "level": 1
+    "level": "BEGINNER"
   },
   {
     "video": {
@@ -291,7 +291,7 @@
     "joint": 1,
     "id": 54,
     "pushPull": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "nameEn": "One Arm Dumbbell Row",
     "nameZh": "單手啞鈴划船",
     "muscles": [2, 16, 17]
@@ -303,12 +303,12 @@
     "joint": 2,
     "pushPull": 1,
     "nameZh": "下斜 EZ-Bar 三頭肌伸展",
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [30, 9],
     "id": 241
   },
   {
-    "level": 3,
+    "level": "ADVANCED",
     "pushPull": 1,
     "nameZh": "單手槓鈴側深蹲",
     "upperLowerCore": 2,
@@ -324,7 +324,7 @@
     "nameEn": "Single-Arm Cable Row",
     "upperLowerCore": 1,
     "modality": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "pushPull": 2,
     "muscles": [2, 16, 17],
     "nameZh": "單手繩索划船"
@@ -337,7 +337,7 @@
     "modality": 1,
     "joint": 1,
     "muscles": [6, 22],
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "啞鈴跨步蹲"
   },
   {
@@ -346,7 +346,7 @@
     "nameZh": "啞鈴側弓箭步",
     "upperLowerCore": 2,
     "joint": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "id": 173,
     "muscles": [6, 22],
     "nameEn": "Dumbbell Side Lunge"
@@ -357,7 +357,7 @@
       "start": 240,
       "end": 258
     },
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameEn": "Rope Triceps Pushdown",
     "joint": 2,
     "modality": 2,
@@ -373,7 +373,7 @@
       "start": 120,
       "end": 137
     },
-    "level": 2,
+    "level": "INTERMEDIATE",
     "modality": 1,
     "pushPull": 2,
     "joint": 2,
@@ -387,7 +387,7 @@
     "upperLowerCore": 1,
     "modality": 2,
     "muscles": [30, 9],
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1,
     "nameZh": "三頭肌下推",
     "joint": 2,
@@ -397,7 +397,7 @@
   {
     "pushPull": 1,
     "nameZh": "坐姿藥球轉體",
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 1,
     "muscles": [1, 13],
     "upperLowerCore": 3,
@@ -414,12 +414,12 @@
     "muscles": [1, 14],
     "modality": 1,
     "joint": 1,
-    "level": 3
+    "level": "ADVANCED"
   },
   {
     "id": 80,
     "modality": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "muscles": [30, 3],
     "upperLowerCore": 1,
     "pushPull": 2,
@@ -430,7 +430,7 @@
   {
     "nameEn": "Side-Plank (from knees)",
     "muscles": [1, 14],
-    "level": 2,
+    "level": "INTERMEDIATE",
     "joint": 1,
     "id": 20,
     "upperLowerCore": 3,
@@ -442,7 +442,7 @@
     "id": 68,
     "joint": 2,
     "pushPull": 2,
-    "level": 3,
+    "level": "ADVANCED",
     "nameEn": "3-Part Curl",
     "modality": 1,
     "nameZh": "三段式彎舉",
@@ -453,7 +453,7 @@
     "muscles": [8, 24, 26],
     "pushPull": 1,
     "id": 212,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameEn": "Dumbbell Twisting Shoulder Press",
     "joint": 1,
     "upperLowerCore": 1,
@@ -465,7 +465,7 @@
     "id": 194,
     "modality": 1,
     "joint": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "pushPull": 1,
     "upperLowerCore": 2,
     "nameZh": "單腳深蹲",
@@ -476,7 +476,7 @@
     "id": 187,
     "upperLowerCore": 2,
     "nameZh": "反向弓箭步",
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 1,
     "nameEn": "Reverse Lunge",
     "modality": 1,
@@ -496,7 +496,7 @@
     "joint": 2,
     "id": 147,
     "nameEn": "Pec Deck",
-    "level": 1
+    "level": "BEGINNER"
   },
   {
     "video": {
@@ -505,7 +505,7 @@
       "end": 152
     },
     "nameEn": "Barbell Curl",
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 2,
     "upperLowerCore": 1,
     "nameZh": "槓鈴彎舉",
@@ -520,7 +520,7 @@
       "start": 410,
       "end": 444
     },
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "上斜啞鈴槌式彎舉",
     "id": 78,
     "pushPull": 2,
@@ -539,11 +539,11 @@
     "pushPull": 1,
     "nameEn": "Smith Machine Squat",
     "joint": 1,
-    "level": 2
+    "level": "INTERMEDIATE"
   },
   {
     "muscles": [5, 20],
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "啞鈴飛鳥",
     "id": 141,
     "modality": 1,
@@ -559,7 +559,7 @@
     "nameZh": "站姿單手繩索划船",
     "modality": 2,
     "pushPull": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "id": 63,
     "upperLowerCore": 1
   },
@@ -570,7 +570,7 @@
       "end": 274
     },
     "nameZh": "俯身槓鈴划船",
-    "level": 1,
+    "level": "BEGINNER",
     "nameEn": "Bent-Over Barbell Row",
     "joint": 1,
     "pushPull": 2,
@@ -584,7 +584,7 @@
     "modality": 1,
     "id": 168,
     "upperLowerCore": 2,
-    "level": 3,
+    "level": "ADVANCED",
     "pushPull": 1,
     "nameZh": "槓鈴跨步蹲",
     "nameEn": "Barbell Walking Lunge",
@@ -595,7 +595,7 @@
     "joint": 2,
     "modality": 3,
     "nameEn": "Lying Single-Leg Curl",
-    "level": 2,
+    "level": "INTERMEDIATE",
     "upperLowerCore": 2,
     "id": 158,
     "nameZh": "仰臥單腳彎舉",
@@ -610,7 +610,7 @@
     "nameZh": "上斜滑輪繩索交叉",
     "upperLowerCore": 1,
     "pushPull": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameEn": "Low Cable Crossover",
     "joint": 2,
     "muscles": [5, 20],
@@ -624,13 +624,13 @@
     "id": 120,
     "joint": 1,
     "modality": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "muscles": [5, 20],
     "upperLowerCore": 1
   },
   {
     "nameZh": "滑輪繩索飛鳥",
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 2,
     "muscles": [5, 20],
     "pushPull": 1,
@@ -643,7 +643,7 @@
     "id": 157,
     "upperLowerCore": 2,
     "muscles": [6, 21],
-    "level": 1,
+    "level": "BEGINNER",
     "modality": 3,
     "joint": 2,
     "nameZh": "仰臥腿部彎舉",
@@ -652,7 +652,7 @@
   },
   {
     "joint": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameZh": "雙槓撐體",
     "nameEn": "Dips",
     "upperLowerCore": 1,
@@ -667,7 +667,7 @@
     "muscles": [2, 16, 17],
     "upperLowerCore": 1,
     "joint": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "pushPull": 2,
     "id": 61,
     "modality": 2
@@ -681,7 +681,7 @@
     "joint": 2,
     "upperLowerCore": 1,
     "nameEn": "Overhead Rope Cable Tricep Extension",
-    "level": 2,
+    "level": "INTERMEDIATE",
     "pushPull": 1,
     "modality": 2,
     "id": 258,
@@ -697,7 +697,7 @@
     "nameEn": "Kneeling Ab Rollout",
     "upperLowerCore": 3,
     "modality": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "id": 24,
     "muscles": [1, 14],
     "pushPull": 1,
@@ -705,7 +705,7 @@
     "joint": 1
   },
   {
-    "level": 1,
+    "level": "BEGINNER",
     "id": 7,
     "nameZh": "交替觸踝",
     "pushPull": 1,
@@ -721,7 +721,7 @@
     "nameEn": "Barbell Front Raise",
     "id": 217,
     "nameZh": "槓鈴前平舉",
-    "level": 2,
+    "level": "INTERMEDIATE",
     "upperLowerCore": 1,
     "pushPull": 1,
     "joint": 2
@@ -733,7 +733,7 @@
     "nameZh": "藥球交叉伏地挺身",
     "id": 132,
     "pushPull": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 1,
     "muscles": [5, 20]
   },
@@ -742,7 +742,7 @@
     "nameZh": "上斜槓鈴仰臥推舉",
     "modality": 1,
     "id": 122,
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 1,
     "nameEn": "Incline Barbell Bench Press",
     "upperLowerCore": 1,
@@ -752,7 +752,7 @@
     "upperLowerCore": 1,
     "pushPull": 1,
     "muscles": [30, 9],
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "仰臥單手啞鈴三頭肌伸展",
     "joint": 2,
     "modality": 1,
@@ -761,7 +761,7 @@
   },
   {
     "muscles": [6, 22],
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1,
     "upperLowerCore": 2,
     "nameZh": "前跨弓箭步",
@@ -772,7 +772,7 @@
   },
   {
     "nameZh": "單手啞鈴肩推",
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1,
     "joint": 1,
     "upperLowerCore": 1,
@@ -782,7 +782,7 @@
     "muscles": [8, 24, 26]
   },
   {
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "上斜旋轉啞鈴仰臥推舉",
     "modality": 1,
     "id": 128,
@@ -804,7 +804,7 @@
     "nameZh": "滑輪繩索彎舉",
     "muscles": [30, 3],
     "modality": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameEn": "Cable Curl",
     "pushPull": 2
   },
@@ -820,14 +820,14 @@
     "modality": 1,
     "pushPull": 1,
     "muscles": [1, 13],
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 1,
     "upperLowerCore": 3
   },
   {
     "modality": 1,
     "upperLowerCore": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "id": 39,
     "pushPull": 2,
     "joint": 1,
@@ -842,7 +842,7 @@
     "muscles": [5, 20],
     "joint": 1,
     "nameEn": "Kneeling Push-Up",
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "跪姿伏地挺身",
     "modality": 1
   },
@@ -852,7 +852,7 @@
     "nameZh": "啞鈴伏地挺身",
     "pushPull": 1,
     "joint": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 1,
     "nameEn": "Dumbbell Push-Up",
     "muscles": [5, 20]
@@ -866,7 +866,7 @@
     "upperLowerCore": 1,
     "muscles": [5, 20],
     "modality": 2,
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 2,
     "id": 142,
     "nameZh": "下斜滑輪繩索交叉",
@@ -885,7 +885,7 @@
     "joint": 1,
     "muscles": [2, 16, 17],
     "id": 50,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "upperLowerCore": 1,
     "pushPull": 2
   },
@@ -893,7 +893,7 @@
     "nameEn": "Preacher Barbell Curl",
     "muscles": [30, 3],
     "id": 86,
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 2,
     "upperLowerCore": 1,
     "pushPull": 2,
@@ -908,7 +908,7 @@
     "pushPull": 1,
     "modality": 1,
     "id": 11,
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 1
   },
   {
@@ -917,14 +917,14 @@
     "muscles": [30, 3],
     "nameZh": "坐姿啞鈴槌式彎舉",
     "modality": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 1,
     "nameEn": "Seated Dumbbell Hammer Curl",
     "joint": 2
   },
   {
     "modality": 3,
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [8, 24, 26],
     "nameEn": "Smith Machine Shoulder Press",
     "nameZh": "史密斯肩推",
@@ -936,7 +936,7 @@
   {
     "pushPull": 1,
     "modality": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [30, 9],
     "id": 252,
     "nameZh": "仰臥反向 EZ-Bar 三頭肌伸展",
@@ -956,7 +956,7 @@
     "nameZh": "啞鈴過頭單手三頭肌伸展",
     "muscles": [30, 9],
     "pushPull": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 2,
     "upperLowerCore": 1
   },
@@ -968,7 +968,7 @@
     "upperLowerCore": 1,
     "nameZh": "上斜滑輪繩索三頭肌伸展",
     "nameEn": "Low Cable Triceps Extension",
-    "level": 2,
+    "level": "INTERMEDIATE",
     "id": 248
   },
   {
@@ -977,7 +977,7 @@
     "id": 223,
     "pushPull": 1,
     "joint": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "槓片前平舉",
     "muscles": [8, 24, 26],
     "upperLowerCore": 1
@@ -986,7 +986,7 @@
     "nameEn": "Bent-Over Cable Rear Delt Raise",
     "upperLowerCore": 1,
     "nameZh": "俯身滑輪繩索後三角平舉",
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 2,
     "id": 218,
     "pushPull": 1,
@@ -1002,12 +1002,12 @@
     "pushPull": 1,
     "id": 249,
     "modality": 2,
-    "level": 2
+    "level": "INTERMEDIATE"
   },
   {
     "pushPull": 1,
     "muscles": [1, 15],
-    "level": 1,
+    "level": "BEGINNER",
     "id": 28,
     "upperLowerCore": 3,
     "nameZh": "屈膝仰臥起坐",
@@ -1025,7 +1025,7 @@
     "upperLowerCore": 1,
     "id": 268,
     "pushPull": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 2,
     "nameEn": "Tricep Pushdown",
     "nameZh": "三頭肌下推",
@@ -1039,7 +1039,7 @@
     "nameEn": "Seated Alternating Dumbell Hammer Curl",
     "modality": 1,
     "muscles": [30, 3],
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 1
   },
   {
@@ -1049,7 +1049,7 @@
       "end": 101
     },
     "nameZh": "反手上斜啞鈴划船",
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 1,
     "upperLowerCore": 1,
     "modality": 1,
@@ -1061,7 +1061,7 @@
   {
     "modality": 1,
     "muscles": [6, 22],
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "啞鈴登階",
     "pushPull": 1,
     "id": 176,
@@ -1073,7 +1073,7 @@
     "modality": 1,
     "nameZh": "單腳提臀",
     "pushPull": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "id": 153,
     "muscles": [6, 21],
     "joint": 1,
@@ -1088,14 +1088,14 @@
     "muscles": [1, 15],
     "joint": 1,
     "modality": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameZh": "負重捲腹"
   },
   {
     "nameEn": "Barbell Reverse Lunge",
     "joint": 1,
     "muscles": [6, 22],
-    "level": 2,
+    "level": "INTERMEDIATE",
     "pushPull": 1,
     "nameZh": "槓鈴反向弓箭步",
     "modality": 1,
@@ -1104,7 +1104,7 @@
   },
   {
     "joint": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "pushPull": 1,
     "nameZh": "窄握仰臥推舉",
     "id": 233,
@@ -1121,7 +1121,7 @@
     },
     "nameZh": "俯身單手長槓鈴划船",
     "nameEn": "Bent-Over Single-Arm Long Barbell Row",
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [2, 16, 17],
     "pushPull": 2,
     "upperLowerCore": 1,
@@ -1135,7 +1135,7 @@
       "start": 667,
       "end": 700
     },
-    "level": 2,
+    "level": "INTERMEDIATE",
     "joint": 2,
     "nameEn": "Overhead Single-Arm Cable Tricep Extension",
     "upperLowerCore": 1,
@@ -1151,7 +1151,7 @@
     "nameEn": "Decline Dumbbell Fly",
     "joint": 2,
     "muscles": [5, 20],
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "下斜啞鈴飛鳥",
     "pushPull": 1,
     "modality": 1
@@ -1159,7 +1159,7 @@
   {
     "pushPull": 1,
     "joint": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "upperLowerCore": 1,
     "nameEn": "Lying Overhead EZ-Bar Tricep Extension",
     "modality": 1,
@@ -1171,7 +1171,7 @@
     "modality": 2,
     "nameEn": "Single-Arm Towel Triceps Pushdown",
     "joint": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1,
     "muscles": [30, 9],
     "nameZh": "單手毛巾三頭肌下推",
@@ -1184,7 +1184,7 @@
       "start": 120,
       "end": 228
     },
-    "level": 1,
+    "level": "BEGINNER",
     "muscles": [1, 14],
     "nameEn": "Front Plank (from knees)",
     "nameZh": "平板支撐 (膝蓋)",
@@ -1201,7 +1201,7 @@
       "end": 468
     },
     "nameEn": "Machine Shoulder Press",
-    "level": 1,
+    "level": "BEGINNER",
     "id": 213,
     "muscles": [8, 24, 26],
     "modality": 3,
@@ -1212,7 +1212,7 @@
   },
   {
     "pushPull": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "",
     "muscles": [30, 3],
     "joint": 2,
@@ -1223,7 +1223,7 @@
   },
   {
     "id": 58,
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 1,
     "muscles": [2, 16, 17],
     "nameZh": "",
@@ -1243,7 +1243,7 @@
     "pushPull": 2,
     "upperLowerCore": 1,
     "nameEn": "Bent-Over Reverse-Grip Barbell Row",
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [2, 16, 17],
     "modality": 1,
     "joint": 1
@@ -1252,7 +1252,7 @@
     "modality": 1,
     "nameZh": "單腳啞鈴箱式深蹲",
     "nameEn": "Single-Leg Dumbbell Box Squat",
-    "level": 3,
+    "level": "ADVANCED",
     "pushPull": 1,
     "joint": 1,
     "upperLowerCore": 2,
@@ -1268,7 +1268,7 @@
     "nameZh": "反握滑輪下拉",
     "pushPull": 2,
     "modality": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameEn": "Reverse-Grip Lat Pulldown",
     "id": 42,
     "muscles": [2, 16],
@@ -1279,7 +1279,7 @@
     "upperLowerCore": 3,
     "nameEn": "Heel Touch",
     "joint": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1,
     "id": 34,
     "modality": 1,
@@ -1289,7 +1289,7 @@
   {
     "nameZh": "跪姿單手滑輪繩索後三角平舉",
     "modality": 2,
-    "level": 3,
+    "level": "ADVANCED",
     "id": 224,
     "pushPull": 1,
     "muscles": [8, 24, 26],
@@ -1301,7 +1301,7 @@
     "id": 107,
     "upperLowerCore": 2,
     "nameZh": "單腳腿推(小腿)",
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 3,
     "muscles": [4, 18],
     "joint": 2,
@@ -1309,7 +1309,7 @@
     "pushPull": 1
   },
   {
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "三頭肌伸展",
     "modality": 1,
     "pushPull": 1,
@@ -1325,7 +1325,7 @@
     "modality": 1,
     "nameZh": "上斜啞鈴旋轉飛鳥",
     "pushPull": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [5, 20],
     "id": 145,
     "joint": 2
@@ -1339,7 +1339,7 @@
     "upperLowerCore": 1,
     "modality": 2,
     "nameEn": "Towel Triceps Pushdown",
-    "level": 1
+    "level": "BEGINNER"
   },
   {
     "video": {
@@ -1351,7 +1351,7 @@
     "nameEn": "Reverse Crunch",
     "joint": 1,
     "id": 5,
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "反向捲腹",
     "muscles": [1, 12],
     "modality": 1,
@@ -1364,7 +1364,7 @@
     "pushPull": 1,
     "joint": 2,
     "modality": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "啞鈴過頭三頭肌伸展",
     "muscles": [30, 9]
   },
@@ -1379,7 +1379,7 @@
     "modality": 1,
     "id": 48,
     "nameZh": "俯身啞鈴划船",
-    "level": 1,
+    "level": "BEGINNER",
     "nameEn": "Bent-Over Dumbbell Row",
     "joint": 1,
     "pushPull": 2
@@ -1396,12 +1396,12 @@
     "upperLowerCore": 1,
     "nameZh": "槓鈴仰臥推舉",
     "id": 113,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameEn": "Barbell Bench Press",
     "pushPull": 1
   },
   {
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 2,
     "muscles": [6, 22],
     "nameZh": "腿部伸展",
@@ -1415,7 +1415,7 @@
     "nameEn": "Bent-Over Alternating Dumbbell Row",
     "muscles": [2, 16, 17],
     "nameZh": "俯身交替啞鈴划船",
-    "level": 2,
+    "level": "INTERMEDIATE",
     "id": 46,
     "modality": 1,
     "upperLowerCore": 1,
@@ -1432,7 +1432,7 @@
     "muscles": [6, 22],
     "id": 183,
     "pushPull": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "modality": 3,
     "nameZh": "腿推",
     "nameEn": "Leg Press",
@@ -1444,7 +1444,7 @@
     "modality": 2,
     "muscles": [30, 9],
     "nameEn": "V-Bar Tricep Pushdown",
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 1,
     "id": 270,
     "nameZh": "V-Bar 三頭肌下推"
@@ -1459,7 +1459,7 @@
     "modality": 1,
     "upperLowerCore": 2,
     "id": 151,
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [6, 21],
     "nameEn": "Elevated Single-Leg Hip Lift",
     "pushPull": 2,
@@ -1469,7 +1469,7 @@
     "upperLowerCore": 1,
     "joint": 2,
     "modality": 3,
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1,
     "muscles": [5, 20],
     "nameZh": "蝴蝶機飛鳥",
@@ -1478,7 +1478,7 @@
   },
   {
     "nameZh": "啞鈴仰臥推舉",
-    "level": 1,
+    "level": "BEGINNER",
     "muscles": [5, 20],
     "modality": 1,
     "id": 117,
@@ -1494,13 +1494,13 @@
     "muscles": [6, 22],
     "pushPull": 1,
     "nameZh": "側深蹲",
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 1,
     "id": 181
   },
   {
     "joint": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "modality": 3,
     "muscles": [4, 18],
     "nameZh": "腿推(小腿)",
@@ -1511,7 +1511,7 @@
   },
   {
     "joint": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "nameEn": "Standing Cable Row",
     "upperLowerCore": 1,
     "nameZh": "站姿繩索划船",
@@ -1529,7 +1529,7 @@
     "upperLowerCore": 2,
     "joint": 1,
     "id": 196,
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "分腿深蹲",
     "modality": 1,
     "muscles": [6, 22],
@@ -1544,7 +1544,7 @@
     },
     "modality": 1,
     "joint": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "muscles": [30, 3],
     "nameZh": "牧師椅單手啞鈴彎舉",
     "pushPull": 2,
@@ -1558,7 +1558,7 @@
     "joint": 2,
     "nameZh": "坐姿交替彎舉",
     "nameEn": "Seated Alternating Curl",
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 2,
     "upperLowerCore": 1,
     "muscles": [30, 3]
@@ -1570,7 +1570,7 @@
     "pushPull": 1,
     "upperLowerCore": 3,
     "nameEn": "Weighted V-Up",
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameZh": "負重 V 型上舉",
     "id": 27
   },
@@ -1583,10 +1583,10 @@
     "nameEn": "Chest Press",
     "modality": 3,
     "upperLowerCore": 1,
-    "level": 1
+    "level": "BEGINNER"
   },
   {
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "槓鈴側登階",
     "pushPull": 1,
     "nameEn": "Lateral Barbell Step-Up",
@@ -1610,12 +1610,12 @@
     "nameZh": "滑輪繩索交叉",
     "upperLowerCore": 1,
     "joint": 2,
-    "level": 3
+    "level": "ADVANCED"
   },
   {
     "modality": 1,
     "upperLowerCore": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "muscles": [6, 21],
     "joint": 1,
     "pushPull": 2,
@@ -1629,13 +1629,13 @@
     "id": 116,
     "upperLowerCore": 1,
     "pushPull": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [5, 20],
     "nameEn": "Decline Smith Machine Bench Press",
     "joint": 1
   },
   {
-    "level": 1,
+    "level": "BEGINNER",
     "id": 98,
     "joint": 2,
     "pushPull": 2,
@@ -1650,7 +1650,7 @@
     "nameEn": "Seated Dumbbell Rear Delt Raise",
     "pushPull": 1,
     "modality": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 2,
     "nameZh": "坐姿啞鈴後三角平舉",
     "muscles": [8, 24, 26],
@@ -1664,14 +1664,14 @@
     "muscles": [8, 24, 26],
     "nameEn": "Bent-Over Dumbbell Rear Delt Raise",
     "pushPull": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "upperLowerCore": 1
   },
   {
     "muscles": [1, 12],
     "joint": 1,
     "nameEn": "Reverse Medicine Ball Crunch",
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "反向藥球捲腹",
     "pushPull": 1,
     "upperLowerCore": 3,
@@ -1682,7 +1682,7 @@
     "muscles": [6, 22],
     "joint": 1,
     "pushPull": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "槓鈴登階",
     "modality": 1,
     "nameEn": "Barbell Step-Up",
@@ -1695,7 +1695,7 @@
     "pushPull": 1,
     "nameZh": "上斜仰臥推舉",
     "muscles": [5, 20],
-    "level": 3,
+    "level": "ADVANCED",
     "nameEn": "Incline Bench Press",
     "upperLowerCore": 1,
     "id": 123
@@ -1707,7 +1707,7 @@
       "end": 346
     },
     "pushPull": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "muscles": [30, 3],
     "nameZh": "單手滑輪繩索彎舉",
     "joint": 2,
@@ -1719,7 +1719,7 @@
   {
     "muscles": [30, 9],
     "nameEn": "Machine Dips",
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 1,
     "joint": 1,
     "nameZh": "機械式雙槓撐體",
@@ -1734,13 +1734,13 @@
     "joint": 1,
     "id": 8,
     "pushPull": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "nameEn": "Bent-Knee Medicine Ball Hip Rotation",
     "upperLowerCore": 3
   },
   {
     "nameZh": "上斜史密斯仰臥推舉",
-    "level": 3,
+    "level": "ADVANCED",
     "upperLowerCore": 1,
     "joint": 1,
     "pushPull": 1,
@@ -1756,7 +1756,7 @@
     "joint": 2,
     "nameEn": "Dumbell Hammer Curl",
     "upperLowerCore": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "modality": 1,
     "pushPull": 2
   },
@@ -1768,7 +1768,7 @@
     "upperLowerCore": 1,
     "muscles": [8, 24, 26],
     "joint": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1
   },
   {
@@ -1779,7 +1779,7 @@
     "modality": 3,
     "joint": 1,
     "pushPull": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "仰臥機械式深蹲"
   },
   {
@@ -1795,14 +1795,14 @@
     "pushPull": 2,
     "id": 53,
     "joint": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "機械式划船"
   },
   {
     "modality": 1,
     "joint": 1,
     "upperLowerCore": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameZh": "單手啞鈴側深蹲",
     "id": 189,
     "muscles": [6, 22],
@@ -1813,7 +1813,7 @@
     "modality": 1,
     "nameZh": "下斜單手啞鈴三頭肌伸展",
     "upperLowerCore": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 2,
     "nameEn": "Decline Single-Arm Dumbbell Triceps Extension",
     "id": 243,
@@ -1825,7 +1825,7 @@
     "nameEn": "Decline Single Dumbbell Triceps Extension",
     "nameZh": "下斜單手啞鈴三頭肌伸展",
     "upperLowerCore": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 1,
     "muscles": [30, 9],
     "joint": 2,
@@ -1833,7 +1833,7 @@
   },
   {
     "muscles": [4, 18],
-    "level": 1,
+    "level": "BEGINNER",
     "nameEn": "Dumbbell Calf Raise",
     "id": 106,
     "joint": 2,
@@ -1843,7 +1843,7 @@
     "upperLowerCore": 2
   },
   {
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 1,
     "pushPull": 1,
     "muscles": [5, 20],
@@ -1864,7 +1864,7 @@
     "muscles": [6, 22],
     "modality": 1,
     "joint": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "id": 193,
     "nameEn": "Single-Leg Dumbbell Squat",
     "nameZh": "單腳啞鈴深蹲"
@@ -1872,7 +1872,7 @@
   {
     "upperLowerCore": 3,
     "muscles": [2, 7, 23],
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "交替超人式",
     "modality": 1,
     "id": 202,
@@ -1886,7 +1886,7 @@
     "modality": 1,
     "pushPull": 1,
     "id": 161,
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 1,
     "upperLowerCore": 2,
     "nameZh": "槓鈴哈克深蹲"
@@ -1903,7 +1903,7 @@
     "id": 38,
     "modality": 3,
     "muscles": [2, 16],
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "窄握滑輪下拉",
     "upperLowerCore": 1
   },
@@ -1912,7 +1912,7 @@
     "joint": 2,
     "modality": 1,
     "upperLowerCore": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "pushPull": 2,
     "muscles": [30, 3],
     "id": 90,
@@ -1927,11 +1927,11 @@
     "id": 13,
     "nameEn": "Decline Twisting Sit-Up",
     "joint": 1,
-    "level": 3
+    "level": "ADVANCED"
   },
   {
     "muscles": [5, 20],
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 1,
     "id": 130,
     "joint": 1,
@@ -1947,13 +1947,13 @@
     "nameZh": "跨步蹲",
     "id": 198,
     "joint": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "modality": 1,
     "nameEn": "Walking Lunge"
   },
   {
     "joint": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 3,
     "nameZh": "超人式",
     "modality": 1,
@@ -1968,7 +1968,7 @@
     "joint": 2,
     "muscles": [6, 22],
     "modality": 3,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "upperLowerCore": 2,
     "nameZh": "單腳伸展",
     "id": 201
@@ -1977,7 +1977,7 @@
     "pushPull": 2,
     "nameZh": "雙手繩索滑輪過頭彎舉",
     "joint": 2,
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 2,
     "id": 84,
     "nameEn": "Overhead Two-Arm Cable Curl",
@@ -1993,7 +1993,7 @@
     "muscles": [30, 3],
     "nameZh": "啞鈴集中彎舉",
     "id": 70,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "modality": 1,
     "nameEn": "Concentration Dumbbell Curl",
     "upperLowerCore": 1,
@@ -2003,7 +2003,7 @@
   {
     "id": 170,
     "nameZh": "啞鈴三點式弓箭步",
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 1,
     "upperLowerCore": 2,
     "nameEn": "Dumbbell Diagonal Lunge",
@@ -2023,7 +2023,7 @@
     "upperLowerCore": 1,
     "muscles": [30, 3],
     "pushPull": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "modality": 2,
     "nameZh": "雙頭繩索滑輪彎舉"
   },
@@ -2041,11 +2041,11 @@
     "nameEn": "Smith Machine Bench Press",
     "nameZh": "史密斯仰臥推舉",
     "pushPull": 1,
-    "level": 2
+    "level": "INTERMEDIATE"
   },
   {
     "muscles": [1, 15],
-    "level": 1,
+    "level": "BEGINNER",
     "nameEn": "Sit-Up",
     "id": 35,
     "joint": 1,
@@ -2064,7 +2064,7 @@
     "nameZh": "滑輪下拉",
     "muscles": [2, 16],
     "nameEn": "Lat Pulldown",
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 1,
     "id": 40,
     "modality": 2,
@@ -2073,7 +2073,7 @@
   {
     "pushPull": 1,
     "upperLowerCore": 2,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "muscles": [6, 22],
     "joint": 2,
     "id": 199,
@@ -2088,7 +2088,7 @@
       "end": 195
     },
     "modality": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "upperLowerCore": 1,
     "joint": 1,
     "pushPull": 2,
@@ -2109,14 +2109,14 @@
     "joint": 2,
     "modality": 1,
     "id": 222,
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1,
     "nameZh": "啞鈴側平舉"
   },
   {
     "muscles": [6, 21],
     "nameZh": "屈膝單腳提臀",
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 1,
     "pushPull": 2,
     "nameEn": "Bent-Knee Single-Leg Hip Lift",
@@ -2130,7 +2130,7 @@
     "id": 165,
     "modality": 1,
     "upperLowerCore": 2,
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "槓鈴分腿深蹲",
     "pushPull": 1,
     "joint": 1
@@ -2143,7 +2143,7 @@
     },
     "modality": 1,
     "nameEn": "Dumbbell Shoulder Press",
-    "level": 2,
+    "level": "INTERMEDIATE",
     "id": 211,
     "nameZh": "啞鈴肩推",
     "joint": 1,
@@ -2158,7 +2158,7 @@
     "id": 71,
     "joint": 2,
     "nameZh": "跨身啞鈴槌式彎舉",
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [30, 3],
     "modality": 1
   },
@@ -2172,7 +2172,7 @@
     "id": 37,
     "modality": 1,
     "muscles": [2, 16],
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 1,
     "nameZh": "輔助引體向上",
     "nameEn": "Assisted Pull-Up",
@@ -2181,7 +2181,7 @@
   {
     "upperLowerCore": 1,
     "id": 134,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "pushPull": 1,
     "nameEn": "Single-Arm Dumbbell Bench Press",
     "nameZh": "單手啞鈴仰臥推舉",
@@ -2190,7 +2190,7 @@
     "joint": 1
   },
   {
-    "level": 1,
+    "level": "BEGINNER",
     "modality": 1,
     "id": 136,
     "upperLowerCore": 1,
@@ -2208,7 +2208,7 @@
     "muscles": [30, 9],
     "nameEn": "Decline Dumbbell Triceps Extension",
     "id": 240,
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 1
   },
   {
@@ -2217,7 +2217,7 @@
       "start": 205,
       "end": 291
     },
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 1,
     "muscles": [2, 16, 17],
     "modality": 1,
@@ -2235,7 +2235,7 @@
     "id": 210,
     "modality": 1,
     "nameZh": "啞鈴前平舉",
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1
   },
   {
@@ -2247,7 +2247,7 @@
     "modality": 1,
     "nameZh": "坐姿小腿上提",
     "pushPull": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 2,
     "muscles": [4, 18],
     "nameEn": "Calf Raise - Seated",
@@ -2255,7 +2255,7 @@
     "id": 104
   },
   {
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 2,
     "nameEn": "Reverse Tricep Pushdown",
     "muscles": [30, 9],
@@ -2271,7 +2271,7 @@
     "nameZh": "寬握伏地挺身",
     "modality": 1,
     "pushPull": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "nameEn": "Wide-Grip Push-Up",
     "joint": 1,
     "id": 137
@@ -2282,7 +2282,7 @@
     "id": 207,
     "muscles": [8, 24, 26],
     "nameZh": "啞鈴阿諾肩推",
-    "level": 2,
+    "level": "INTERMEDIATE",
     "joint": 1,
     "pushPull": 1,
     "nameEn": "Arnold Dumbbell Press"
@@ -2295,7 +2295,7 @@
     "modality": 1,
     "upperLowerCore": 3,
     "pushPull": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "藥球 V 型上舉"
   },
   {
@@ -2304,7 +2304,7 @@
       "start": 162,
       "end": 172
     },
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 1,
     "joint": 1,
     "upperLowerCore": 3,
@@ -2320,7 +2320,7 @@
     "upperLowerCore": 1,
     "modality": 1,
     "id": 257,
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "EZ-Bar 過頭三頭肌伸展",
     "muscles": [30, 9],
     "joint": 2
@@ -2330,7 +2330,7 @@
     "modality": 3,
     "muscles": [6, 21],
     "id": 156,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "upperLowerCore": 2,
     "nameEn": "Lying Alternating Leg Curl",
     "pushPull": 2,
@@ -2348,7 +2348,7 @@
     "muscles": [30, 3],
     "nameZh": "坐姿啞鈴彎舉",
     "id": 96,
-    "level": 1,
+    "level": "BEGINNER",
     "modality": 1,
     "nameEn": "Seated Dumbbell Curl"
   },
@@ -2359,7 +2359,7 @@
       "end": 262
     },
     "muscles": [30, 3],
-    "level": 3,
+    "level": "ADVANCED",
     "id": 85,
     "pushPull": 2,
     "nameZh": "雙頭繩索滑輪過頭彎舉",
@@ -2373,7 +2373,7 @@
     "modality": 3,
     "nameZh": "腿部彎舉",
     "id": 155,
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 2,
     "nameEn": "Leg Curl",
     "muscles": [6, 21],
@@ -2390,7 +2390,7 @@
     "muscles": [6, 22],
     "modality": 1,
     "pushPull": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "nameEn": "Dumbbell Split Squat",
     "nameZh": "啞鈴分腿深蹲",
     "upperLowerCore": 2
@@ -2399,7 +2399,7 @@
     "muscles": [6, 22],
     "joint": 1,
     "upperLowerCore": 2,
-    "level": 3,
+    "level": "ADVANCED",
     "pushPull": 1,
     "nameZh": "單腳箱式深蹲",
     "modality": 1,
@@ -2413,7 +2413,7 @@
     "muscles": [5, 20],
     "pushPull": 1,
     "id": 121,
-    "level": 3,
+    "level": "ADVANCED",
     "upperLowerCore": 1,
     "nameEn": "Incline Alternating Dumbbell Bench Press"
   },
@@ -2425,7 +2425,7 @@
     "modality": 1,
     "muscles": [1, 15],
     "nameZh": "捲腹",
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 3
   },
   {
@@ -2442,7 +2442,7 @@
     "joint": 1,
     "muscles": [1, 13],
     "nameEn": "Cable Chop",
-    "level": 3
+    "level": "ADVANCED"
   },
   {
     "id": 186,
@@ -2453,7 +2453,7 @@
     "upperLowerCore": 2,
     "nameZh": "機械式哈克深蹲",
     "modality": 3,
-    "level": 1
+    "level": "BEGINNER"
   },
   {
     "video": {
@@ -2463,7 +2463,7 @@
     },
     "nameZh": "上斜臀推",
     "nameEn": "Incline Hip Thrust",
-    "level": 3,
+    "level": "ADVANCED",
     "pushPull": 1,
     "joint": 1,
     "modality": 1,
@@ -2480,21 +2480,21 @@
     "pushPull": 1,
     "joint": 2,
     "id": 109,
-    "level": 2
+    "level": "INTERMEDIATE"
   },
   {
     "upperLowerCore": 1,
     "modality": 1,
     "muscles": [5, 20],
     "id": 112,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameZh": "交替啞鈴仰臥推舉",
     "nameEn": "Alternating Dumbbell Bench Press",
     "pushPull": 1,
     "joint": 1
   },
   {
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1,
     "joint": 1,
     "id": 235,
@@ -2506,7 +2506,7 @@
   },
   {
     "muscles": [30, 3],
-    "level": 1,
+    "level": "BEGINNER",
     "modality": 1,
     "pushPull": 2,
     "upperLowerCore": 1,
@@ -2517,7 +2517,7 @@
   },
   {
     "upperLowerCore": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "id": 209,
     "joint": 1,
     "muscles": [8, 24, 26],
@@ -2530,7 +2530,7 @@
     "nameEn": "Cable Front Raise",
     "upperLowerCore": 1,
     "muscles": [8, 24, 26],
-    "level": 2,
+    "level": "INTERMEDIATE",
     "joint": 2,
     "pushPull": 1,
     "modality": 2,
@@ -2540,7 +2540,7 @@
   {
     "id": 203,
     "muscles": [2, 7, 23],
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 3,
     "nameZh": "背部伸展",
     "joint": 1,
@@ -2551,7 +2551,7 @@
   {
     "muscles": [5, 20],
     "pushPull": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "id": 115,
     "nameZh": "下斜啞鈴仰臥推舉",
     "upperLowerCore": 1,
@@ -2562,7 +2562,7 @@
   {
     "upperLowerCore": 1,
     "id": 246,
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 2,
     "pushPull": 1,
     "muscles": [30, 9],
@@ -2577,7 +2577,7 @@
     "muscles": [8, 24, 26],
     "id": 227,
     "upperLowerCore": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 2,
     "nameEn": "Lying Single-Arm Dumbbell Rear Delt Raise"
   },
@@ -2589,7 +2589,7 @@
     },
     "pushPull": 2,
     "nameZh": "單手俯身啞鈴槌式划船",
-    "level": 1,
+    "level": "BEGINNER",
     "nameEn": "Single-Arm Bent-Over Hammer Dumbbell Row",
     "modality": 1,
     "id": 49,
@@ -2609,7 +2609,7 @@
     "pushPull": 1,
     "nameEn": "Single-Leg Dumbbell Calf Raise",
     "joint": 2,
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [4, 18],
     "modality": 1
   },
@@ -2626,7 +2626,7 @@
     "upperLowerCore": 3,
     "joint": 1,
     "modality": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "muscles": [1, 15]
   },
   {
@@ -2636,7 +2636,7 @@
     "joint": 1,
     "id": 21,
     "modality": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "nameEn": "Side-Plank (hip lift)",
     "upperLowerCore": 3
   },
@@ -2647,12 +2647,12 @@
     "nameZh": "反手彎舉",
     "upperLowerCore": 1,
     "muscles": [30, 3],
-    "level": 3,
+    "level": "ADVANCED",
     "pushPull": 2,
     "id": 92
   },
   {
-    "level": 2,
+    "level": "INTERMEDIATE",
     "nameZh": "雙頭繩索划船",
     "id": 56,
     "muscles": [2, 16, 17],
@@ -2672,7 +2672,7 @@
     "nameZh": "平板支撐 (腳趾)",
     "upperLowerCore": 3,
     "pushPull": 3,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "muscles": [1, 14],
     "id": 18,
     "nameEn": "Front Plank (from toes)",
@@ -2687,7 +2687,7 @@
     "upperLowerCore": 2,
     "muscles": [6, 22],
     "nameZh": "槓鈴弓箭步",
-    "level": 2
+    "level": "INTERMEDIATE"
   },
   {
     "upperLowerCore": 1,
@@ -2698,11 +2698,11 @@
     "joint": 2,
     "nameEn": "Incline Alternating Dumbbell Hammer Curl",
     "modality": 1,
-    "level": 3
+    "level": "ADVANCED"
   },
   {
     "modality": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "pushPull": 1,
     "nameZh": "槓鈴側弓箭步",
     "muscles": [6, 22],
@@ -2717,7 +2717,7 @@
     "joint": 2,
     "upperLowerCore": 1,
     "id": 245,
-    "level": 3,
+    "level": "ADVANCED",
     "nameEn": "Incline EZ-Bar Tricep Extension",
     "nameZh": "上斜 EZ-Bar 三頭肌伸展",
     "modality": 1
@@ -2727,7 +2727,7 @@
     "joint": 1,
     "pushPull": 1,
     "nameEn": "Full Reverse Crunch",
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [1, 12],
     "id": 1,
     "modality": 1,
@@ -2744,7 +2744,7 @@
     "nameEn": "Machine Curl",
     "id": 83,
     "muscles": [30, 3],
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 2,
     "upperLowerCore": 1,
     "joint": 2
@@ -2758,7 +2758,7 @@
     "upperLowerCore": 3,
     "id": 206,
     "joint": 1,
-    "level": 1
+    "level": "BEGINNER"
   },
   {
     "nameEn": "Decline Sit-Up",
@@ -2769,7 +2769,7 @@
     "upperLowerCore": 3,
     "modality": 1,
     "pushPull": 1,
-    "level": 3
+    "level": "ADVANCED"
   },
   {
     "video": {
@@ -2779,7 +2779,7 @@
     },
     "modality": 1,
     "muscles": [30, 9],
-    "level": 2,
+    "level": "INTERMEDIATE",
     "joint": 1,
     "nameEn": "Forward Lean Dips",
     "nameZh": "前傾雙槓撐體",
@@ -2793,7 +2793,7 @@
     "pushPull": 1,
     "id": 125,
     "muscles": [5, 20],
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 1,
     "modality": 1,
     "upperLowerCore": 1
@@ -2805,7 +2805,7 @@
     "muscles": [6, 22],
     "nameEn": "Step-Up",
     "modality": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1,
     "id": 197
   },
@@ -2818,11 +2818,11 @@
     "nameEn": "Single-Arm Triceps Pushdown",
     "upperLowerCore": 1,
     "nameZh": "單手三頭肌下推",
-    "level": 2
+    "level": "INTERMEDIATE"
   },
   {
     "modality": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "單腳槓鈴深蹲",
     "joint": 1,
     "muscles": [6, 22],
@@ -2843,7 +2843,7 @@
     "joint": 1,
     "id": 4,
     "pushPull": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 1,
     "nameZh": "仰臥臀推"
   },
@@ -2852,14 +2852,14 @@
     "id": 152,
     "joint": 1,
     "nameEn": "Hip Lift",
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 2,
     "muscles": [6, 21],
     "modality": 1,
     "pushPull": 2
   },
   {
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 2,
     "pushPull": 1,
     "joint": 1,
@@ -2877,13 +2877,13 @@
     "muscles": [30, 3],
     "id": 88,
     "nameZh": "牧師椅啞鈴彎舉",
-    "level": 2,
+    "level": "INTERMEDIATE",
     "upperLowerCore": 1
   },
   {
     "muscles": [8, 25],
     "joint": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "modality": 2,
     "upperLowerCore": 1,
     "pushPull": 1,
@@ -2892,7 +2892,7 @@
     "id": 232
   },
   {
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "上/下斜伏地挺身",
     "muscles": [5, 20],
     "joint": 1,
@@ -2910,12 +2910,12 @@
     "joint": 2,
     "upperLowerCore": 2,
     "id": 102,
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 1
   },
   {
     "pushPull": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "joint": 2,
     "id": 247,
     "modality": 1,
@@ -2930,13 +2930,13 @@
     "modality": 1,
     "id": 169,
     "joint": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "pushPull": 1,
     "nameEn": "Diagonal Lunge",
     "upperLowerCore": 2
   },
   {
-    "level": 3,
+    "level": "ADVANCED",
     "upperLowerCore": 1,
     "pushPull": 2,
     "muscles": [30, 3],
@@ -2949,7 +2949,7 @@
   {
     "upperLowerCore": 1,
     "muscles": [30, 9],
-    "level": 2,
+    "level": "INTERMEDIATE",
     "pushPull": 1,
     "joint": 1,
     "nameZh": "菱形伏地挺身",
@@ -2958,7 +2958,7 @@
     "modality": 1
   },
   {
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "交替啞鈴彎舉",
     "muscles": [30, 3],
     "id": 64,
@@ -2974,7 +2974,7 @@
     "id": 236,
     "modality": 1,
     "muscles": [30, 9],
-    "level": 2,
+    "level": "INTERMEDIATE",
     "joint": 1,
     "pushPull": 1,
     "nameZh": "板凳支撐"
@@ -2986,7 +2986,7 @@
       "end": 328
     },
     "id": 208,
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "槓鈴肩推",
     "modality": 1,
     "upperLowerCore": 1,
@@ -3002,7 +3002,7 @@
     "pushPull": 2,
     "modality": 2,
     "id": 81,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "joint": 2,
     "upperLowerCore": 1
   },
@@ -3014,7 +3014,7 @@
     "modality": 1,
     "nameEn": "Lunge",
     "joint": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 1
   },
   {
@@ -3024,14 +3024,14 @@
     "joint": 1,
     "nameEn": "Decline Cross Sit-Up",
     "muscles": [1, 13],
-    "level": 3,
+    "level": "ADVANCED",
     "id": 12,
     "upperLowerCore": 3
   },
   {
     "nameEn": "Incline Single-Arm Dumbbell Bench Press",
     "id": 126,
-    "level": 3,
+    "level": "ADVANCED",
     "nameZh": "上斜單手啞鈴仰臥推舉",
     "pushPull": 1,
     "muscles": [5, 20],
@@ -3048,13 +3048,13 @@
     "upperLowerCore": 2,
     "nameZh": "啞鈴深蹲",
     "nameEn": "Dumbbell Squat",
-    "level": 1
+    "level": "BEGINNER"
   },
   {
     "pushPull": 1,
     "muscles": [30, 9],
     "modality": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "nameEn": "Lying Tricep Extensions",
     "upperLowerCore": 1,
     "joint": 2,
@@ -3071,7 +3071,7 @@
     "id": 16,
     "nameEn": "Trunk Rotation",
     "muscles": [1, 13],
-    "level": 3,
+    "level": "ADVANCED",
     "pushPull": 1,
     "modality": 1,
     "nameZh": "軀幹旋轉",
@@ -3086,7 +3086,7 @@
     "nameEn": "Lying Dumbbell Rear Delt Raise",
     "joint": 2,
     "pushPull": 1,
-    "level": 1
+    "level": "BEGINNER"
   },
   {
     "id": 110,
@@ -3094,7 +3094,7 @@
     "modality": 3,
     "muscles": [4, 19],
     "nameEn": "Seated Calf Raise",
-    "level": 1,
+    "level": "BEGINNER",
     "joint": 2,
     "pushPull": 1,
     "nameZh": "坐姿小腿上提"
@@ -3105,7 +3105,7 @@
       "start": 150,
       "end": 155
     },
-    "level": 3,
+    "level": "ADVANCED",
     "muscles": [30, 3],
     "nameEn": "Spider Curl",
     "nameZh": "前俯彎舉",
@@ -3120,7 +3120,7 @@
     "nameEn": "Preacher EZ-Bar Curl",
     "pushPull": 2,
     "modality": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "id": 89,
     "muscles": [30, 3],
     "joint": 2,
@@ -3140,7 +3140,7 @@
     "upperLowerCore": 3,
     "nameEn": "Incline Reverse Crunch",
     "pushPull": 1,
-    "level": 3
+    "level": "ADVANCED"
   },
   {
     "pushPull": 2,
@@ -3151,7 +3151,7 @@
     "joint": 2,
     "muscles": [6, 21],
     "nameEn": "Seated Leg Curl",
-    "level": 1
+    "level": "BEGINNER"
   },
   {
     "modality": 1,
@@ -3160,7 +3160,7 @@
     "nameZh": "V-Bar 引體向上",
     "upperLowerCore": 1,
     "pushPull": 2,
-    "level": 3,
+    "level": "ADVANCED",
     "id": 44,
     "muscles": [2, 16]
   },
@@ -3173,7 +3173,7 @@
     "muscles": [6, 22],
     "modality": 1,
     "nameEn": "Dumbbell Lunge",
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "啞鈴弓箭步",
     "pushPull": 1,
     "id": 171,
@@ -3181,7 +3181,7 @@
     "upperLowerCore": 2
   },
   {
-    "level": 1,
+    "level": "BEGINNER",
     "pushPull": 2,
     "nameZh": "俯臥屈膝交替超人式(四腳獸)",
     "id": 204,
@@ -3198,7 +3198,7 @@
       "end": 192
     },
     "joint": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "id": 29,
     "pushPull": 1,
     "nameZh": "屈膝捲腹",
@@ -3215,7 +3215,7 @@
     },
     "id": 214,
     "joint": 1,
-    "level": 2,
+    "level": "INTERMEDIATE",
     "pushPull": 1,
     "modality": 1,
     "nameZh": "坐姿啞鈴後三角肘平舉",
@@ -3235,7 +3235,7 @@
     "nameZh": "啞鈴彎舉",
     "modality": 1,
     "pushPull": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "nameEn": "Dumbbell Curl",
     "joint": 2
   },
@@ -3252,13 +3252,13 @@
     "id": 261,
     "pushPull": 1,
     "modality": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "啞鈴過頭單手三頭肌伸展"
   },
   {
     "nameEn": "Lying Single Dumbbell Triceps Extension",
     "joint": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 1,
     "nameZh": "仰臥單手啞鈴三頭肌伸展",
     "id": 253,
@@ -3275,7 +3275,7 @@
     "modality": 1,
     "muscles": [1, 15],
     "pushPull": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 1,
     "nameZh": "下斜捲腹",
     "id": 32,
@@ -3289,7 +3289,7 @@
       "end": 123
     },
     "joint": 2,
-    "level": 3,
+    "level": "ADVANCED",
     "modality": 2,
     "id": 143,
     "nameZh": "上斜滑輪繩索飛鳥",
@@ -3303,7 +3303,7 @@
     "nameZh": "槓鈴側深蹲",
     "id": 179,
     "muscles": [6, 22],
-    "level": 2,
+    "level": "INTERMEDIATE",
     "upperLowerCore": 2,
     "nameEn": "Lateral Barbell Squat",
     "modality": 1,
@@ -3311,7 +3311,7 @@
   },
   {
     "joint": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "upperLowerCore": 2,
     "muscles": [6, 22],
     "pushPull": 1,
@@ -3324,7 +3324,7 @@
     "pushPull": 1,
     "id": 160,
     "modality": 1,
-    "level": 3,
+    "level": "ADVANCED",
     "joint": 1,
     "nameZh": "槓鈴三點式弓箭步",
     "upperLowerCore": 2,
@@ -3340,7 +3340,7 @@
     "modality": 1,
     "joint": 1,
     "pushPull": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "引體向上",
     "id": 41,
     "nameEn": "Pull-Up",
@@ -3357,7 +3357,7 @@
     "nameEn": "Calf Raise - Standing",
     "muscles": [4, 18],
     "joint": 2,
-    "level": 1,
+    "level": "BEGINNER",
     "nameZh": "站姿小腿上提",
     "pushPull": 1,
     "modality": 1,
@@ -3373,7 +3373,7 @@
     "nameEn": "Dumbbell Kickback",
     "nameZh": "啞鈴後屈伸",
     "pushPull": 1,
-    "level": 1,
+    "level": "BEGINNER",
     "id": 244,
     "muscles": [30, 9],
     "joint": 2,
