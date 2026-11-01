@@ -13,12 +13,11 @@ router.get('/', async (req, res) => {
 
 router.post('/', async (req: Request, res: Response, next: NextFunction) => {
   try {
-    const { planId, note, date, exerciseList } = PostWorkoutRecordParamsSchema.parse(req.body);
+    const { note, date, exerciseList } = PostWorkoutRecordParamsSchema.parse(req.body);
     const userId = req.user!.id;
     const workoutRecord = await prisma.workoutRecord.create({
       data: {
         userId,
-        planId,
         note,
         date,
         exerciseList: {

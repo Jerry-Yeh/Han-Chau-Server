@@ -1,7 +1,6 @@
 import { z } from 'zod';
 
 export const PostWorkoutRecordParamsSchema = z.object({
-    planId: z.string(),
     note: z.string().max(255).optional(),
     date: z.coerce.date(),
     exerciseList: z.array(z.object({

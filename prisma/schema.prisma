@@ -103,7 +103,6 @@ model WorkoutPlan {
   userId       String               @map("user_id")
   name         String
   exerciseList WorkoutPlanExercise[]
-  records      WorkoutRecord[]
 
   user User @relation(fields: [userId], references: [id])
 
@@ -118,7 +117,7 @@ model WorkoutPlanExercise {
   workoutPlanId String @map("workout_plan_id")
 
   exercise    Exercise    @relation(fields: [exerciseId], references: [id])
-  workoutPlan WorkoutPlan @relation(fields: [workoutPlanId], references: [id])
+  workoutPlan WorkoutPlan @relation(fields: [workoutPlanId], references: [id], onDelete: Cascade)
 
   @@map("workout_plan_exercise")
 }
@@ -126,13 +125,11 @@ model WorkoutPlanExercise {
 model WorkoutRecord {
   id           String                  @id @default(uuid())
   userId       String                  @map("user_id")
-  planId       String                  @map("plan_id")
   note         String?
   date         DateTime
   exerciseList WorkoutRecordExercise[]
 
   user User                    @relation(fields: [userId], references: [id])
-  plan WorkoutPlan             @relation(fields: [planId], references: [id])
 
   @@map("workout_record")
 }
