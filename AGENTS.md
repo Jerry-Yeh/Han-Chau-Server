@@ -1,0 +1,15 @@
+## Agent skills
+
+This backend serves the Han-Chau frontend. Planning docs and issues for both repos live in the frontend repo.
+
+### Issue tracker
+
+Issues and specs live in GitHub Issues on the frontend repo (Jerry-Yeh/Han-Chau), via the `gh` CLI. Always pass `-R Jerry-Yeh/Han-Chau`. Reference issues from this repo's PRs and commits in full form, e.g. `Closes Jerry-Yeh/Han-Chau#2`. See `../Han-Chau/docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five canonical labels (needs-triage, needs-info, ready-for-agent, ready-for-human, wontfix). See `../Han-Chau/docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context, kept in the frontend repo: `../Han-Chau/GLOSSARY.md` and `../Han-Chau/docs/adr/`. See `../Han-Chau/docs/agents/domain.md`.
