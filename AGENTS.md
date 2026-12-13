@@ -1,3 +1,7 @@
+## Branch workflow
+
+GitHub Flow, no `develop` branch. Never commit to `main` directly: branch off `main` per issue (e.g. `feat/2-workout-plan-crud`), then open a PR into `main`. CI (`.github/workflows/ci.yml`) must pass before merging.
+
 ## Agent skills
 
 This backend serves the Han-Chau frontend. Planning docs and issues for both repos live in the frontend repo.
