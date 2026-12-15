@@ -2,6 +2,10 @@
 
 GitHub Flow, no `develop` branch. Never commit to `main` directly: branch off `main` per issue (e.g. `feat/2-workout-plan-crud`), then open a PR into `main`. CI (`.github/workflows/ci.yml`) must pass before merging.
 
+## Testing
+
+`npm test` needs a local test database: see `docs/testing.md`. `npm run typecheck` covers `src/` and `test/`.
+
 ## Agent skills
 
 This backend serves the Han-Chau frontend. Planning docs and issues for both repos live in the frontend repo.
