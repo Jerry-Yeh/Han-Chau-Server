@@ -11,6 +11,18 @@ Content-Type: application/json
   "userId": "Ahs3fwmvJEU3F7uqMBL728lvvoJ3",
   "name": "國際練胸日",
   "exerciseList": [
-    { "id": 77, "sets": 3, "reps": 10 }
+    { "exerciseId": 77, "sets": 3, "reps": 10 }
+  ]
+}
+
+### Update workout plan (name and/or full exerciseList replacement)
+PATCH {{baseUrl}}/api/workout-plans/{{planId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "國際練背日",
+  "exerciseList": [
+    { "exerciseId": 77, "sets": 4, "reps": 8 }
   ]
 }
