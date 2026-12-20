@@ -4,6 +4,7 @@ import { Prisma } from '@prisma/client';
 import { prisma } from '../lib/prisma';
 import {
   GetWorkoutPlansQuerySchema,
+  PatchWorkoutPlanParamsSchema,
   PostWorkoutPlanParamsSchema,
   WorkoutPlanIdParamsSchema,
 } from '../schemas/workoutPlan.schema';
@@ -13,7 +14,7 @@ const router = Router();
 const workoutPlanSelect = {
   id: true,
   name: true,
-  exerciseList: { select: { exerciseId: true, sets: true, reps: true } },
+  exerciseList: { select: { id: true, exerciseId: true, sets: true, reps: true } },
 } satisfies Prisma.WorkoutPlanSelect;
 
 router.get('/', async (req: Request, res: Response, next: NextFunction) => {
@@ -68,19 +69,36 @@ router.post('/', async (req: Request, res: Response, next: NextFunction) => {
         userId,
         name,
         exerciseList: {
-          create: exerciseList.map(({ id, sets, reps }) => ({
-            exerciseId: id,
-            sets,
-            reps,
-          })),
+          create: exerciseList,
         },
       },
-      include: {
-        exerciseList: { select: { exerciseId: true, sets: true, reps: true } },
-      },
+      select: workoutPlanSelect,
     });
 
     res.status(201).json(workoutPlan);
+  } catch (err) {
+    next(err);
+  }
+});
+
+router.patch('/:id', async (req: Request, res: Response, next: NextFunction) => {
+  try {
+    const { id } = WorkoutPlanIdParamsSchema.parse(req.params);
+    const { name, exerciseList } = PatchWorkoutPlanParamsSchema.parse(req.body);
+    const userId = req.user!.id;
+
+    // A nested write runs in one transaction: the old Plan Exercises are only removed
+    // if the new ones are created.
+    const plan = await prisma.workoutPlan.update({
+      where: { id, userId },
+      data: {
+        name,
+        exerciseList: exerciseList && { deleteMany: {}, create: exerciseList },
+      },
+      select: workoutPlanSelect,
+    });
+
+    res.json(plan);
   } catch (err) {
     next(err);
   }
