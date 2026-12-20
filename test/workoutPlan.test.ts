@@ -1,5 +1,6 @@
 import request from 'supertest';
 import { describe, expect, it } from 'vitest';
+import { ExerciseLevel } from '@prisma/client';
 
 import app from '../src/app';
 import { prisma } from '../src/lib/prisma';
@@ -15,7 +16,7 @@ const createExercises = (...ids: number[]) =>
       id,
       nameEn: `exercise-${id}`,
       nameZh: `exercise-${id}`,
-      level: 'BEGINNER' as const,
+      level: ExerciseLevel.BEGINNER,
       modality: 0,
       upperLowerCore: 0,
       pushPull: 0,
