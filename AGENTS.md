@@ -4,7 +4,7 @@ GitHub Flow, no `develop` branch. Never commit to `main` directly: branch off `m
 
 ## Local development
 
-`npm run dev` and the `db:*` scripts use a local database, `han_chau_dev`: see `docs/local-development.md`. Never run them against the production Supabase database; production migrations run only through `npm run db:migrate:deploy` as part of deploying.
+`npm run dev` and the `db:*` scripts use a local database, `han_chau_dev`: see `docs/local-development.md`. Never run them from a laptop against the production Supabase database: production migrations run only as part of deploying, through `npm run db:migrate:deploy`.
 
 ## Testing
 
