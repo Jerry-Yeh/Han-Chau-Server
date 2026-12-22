@@ -2,6 +2,10 @@
 
 GitHub Flow, no `develop` branch. Never commit to `main` directly: branch off `main` per issue (e.g. `feat/2-workout-plan-crud`), then open a PR into `main`. CI (`.github/workflows/ci.yml`) must pass before merging.
 
+## Local development
+
+`npm run dev` and the `db:*` scripts use a local database, `han_chau_dev`: see `docs/local-development.md`. Never run them against the production Supabase database; production migrations run only through `npm run db:migrate:deploy` as part of deploying.
+
 ## Testing
 
 `npm test` needs a local test database: see `docs/testing.md`. `npm run typecheck` covers `src/` and `test/`.
