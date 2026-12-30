@@ -20,7 +20,7 @@ app.get('/', (_req, res) => {
   res.send('Han-Chau-Server is running 🚀');
 });
 
-app.use('/api/users', userRoutes);
+app.use('/api/users', verifyToken, userRoutes);
 app.use('/api/exercises', exerciseRoutes);
 app.use('/api/workout-plans', verifyToken, workoutPlanRoutes);
 app.use('/api/workout-records', verifyToken, workoutRecordRoutes);
